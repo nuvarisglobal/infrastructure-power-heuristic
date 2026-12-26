@@ -23,8 +23,8 @@ The scores are ordinal.  An EPG score twice as high does not establish twice the
 
 ## Apply the framework
 
-- [Lobito Corridor](https://nuvaris.global/lobito-corridor-from-strategic-potential-to-usable-capacity/) — Examine the difference between strategic potential and usable freight capacity.
-- [Malaysia’s East Coast Rail Link](https://nuvaris.global/malaysias-east-coast-rail-link-from-construction-to-deployable-capacity/) — Consider what evidence would justify revising an assessment as construction progresses towards operation.
+- [Lobito Corridor](https://nuvaris.global/lobito-corridor-from-strategic-potential-to-usable-capacity/) - Examine the difference between strategic potential and usable freight capacity.
+- [Malaysia’s East Coast Rail Link](https://nuvaris.global/malaysias-east-coast-rail-link-from-construction-to-deployable-capacity/) - Consider what evidence would justify revising an assessment as construction progresses towards operation.
 
 For each case, record the assessment date, distinguish observed operations from planned capacity and specify what new evidence would change the score.
 
